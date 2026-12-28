@@ -1,0 +1,6 @@
+{
+  "name": "Profumology BD",
+  "description": "Authentic designer and niche fragrance decants, 1.5ml testers, curated combos, custom gift boxes, and tube refills delivered across Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
